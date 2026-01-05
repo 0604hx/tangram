@@ -1,0 +1,32 @@
+{
+    "workspaces": [
+        "server",
+        "app",
+        "web",
+        "shared"
+    ],
+    "name": "tangram",
+    "type": "module",
+    "private": true,
+    "scripts": {
+        "serve": "bun --cwd server dev",
+        "serve:init": "bun --cwd server dev --init",
+        "serve:config": "bun --cwd server dev --config",
+        "serve:db": "bun --cwd server dev --db",
+        "serve:build": "bun --cwd server build",
+        "serve:id": "bun --cwd server dev --id",
+        "app:h5": "bun --cwd app dev:h5",
+        "app:h5:build": "bun --cwd app build:h5",
+        "app:h5:build:dev": "bun --cwd app build:h5:dev",
+        "app:mp": "bun --cwd app dev:mp",
+        "app:mp:build": "bun --cwd app build:mp"
+    },
+    "dependencies": {
+        "adm-zip": "^0.5.16",
+        "picocolors": "^1.1.1",
+        "sm-crypto": "^0.3.13"
+    },
+    "devDependencies": {
+        "@types/bun": "latest"
+    }
+}

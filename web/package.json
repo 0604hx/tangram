@@ -1,0 +1,7 @@
+{
+    "name": "@tangram/web",
+    "description": "PC端后台管理",
+    "dependencies": {
+        "@tangram/shared": "workspace:*"
+    }
+}

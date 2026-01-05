@@ -1,0 +1,28 @@
+{
+    "globalStyle": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "迷你七巧板",
+        "navigationBarBackgroundColor": "#ff0000",
+        "navigationBarTextStyle": "black"
+    },
+    "easycom": {
+        "autoscan": true,
+        "custom": {
+            "^wd-(.*)": "wot-design-uni/components/wd-$1/wd-$1.vue"
+        }
+    },
+    "pages": [
+        { "path": "pages/index", "name": "home" },
+        { "path": "pages/play", "name":"play" },
+        { "path": "pages/setting", "name":"setting" }
+    ],
+    "subPackages": [
+        {
+            "root": "pages-sub",
+            "pages": [
+                { "path": "editor" },
+                { "path": "about" }
+            ]
+        }
+    ]
+}

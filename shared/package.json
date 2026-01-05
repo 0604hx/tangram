@@ -1,0 +1,8 @@
+{
+    "name": "@tangram/shared",
+    "main": "index.js",
+    "description": "公共函数",
+    "dependencies": {
+        "dayjs": "^1.11.19"
+    }
+}
